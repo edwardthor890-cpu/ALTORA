@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALTORA | Aéro Québec - Vidrios Impecables. Riesgo Cero.</title>
+    <meta name="description" content="ALTORA Aéro Québec: Lavado de fachadas corporativas con drones de alta precisión. Sin andamios, sin ruidos, resultados perfectos. Cotización instantánea.">
+    
+    <!-- TIPOGRAFÍA Y TAILWIND -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              altora: { gold: '#D4AF37', black: '#0A0A0A', cream: '#F5F5DC' }
+            },
+            fontFamily: {
+              'serif': ['Cinzel', 'serif'],
+              'sans': ['Montserrat', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-altora-black text-altora-cream font-sans overflow-x-hidden">
+
+    <!-- HEADER -->
+    <header id="main-header" class="fixed w-full z-50 bg-black/60 backdrop-blur-xl border-b border-altora-gold/10">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex flex-col">
+                <a href="#" class="font-serif text-2xl font-bold tracking-[0.2em] text-altora-gold">ALTORA</a>
+                <span class="text-[10px] uppercase tracking-[0.4em] text-gray-500 -mt-1">Aéro Québec</span>
+            </div>
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-altora-gold text-2xl" aria-label="Menu">☰</button>
+            <!-- Desktop Nav -->
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#tecnologia" class="text-[11px] uppercase tracking-[0.15em] text-gray-400 hover:text-altora-gold transition-colors">Tecnología</a>
+                <a href="#portafolio" class="text-[11px] uppercase tracking-[0.15em] text-gray-400 hover:text-altora-gold transition-colors">Portafolio</a>
+                <a href="#contacto" class="text-[11px] uppercase tracking-[0.15em] font-bold text-altora-gold border border-altora-gold px-4 py-2 hover:bg-altora-gold hover:text-black transition-all">COTIZACIÓN INSTANTÁNEA</a>
+            </div>
+        </nav>
+        <!-- Mobile Nav -->
+        <div id="mobile-menu" class="md:hidden hidden bg-black/95 backdrop-blur-xl border-t border-altora-gold/10 px-6 py-4 space-y-4">
+            <a href="#tecnologia" class="block text-sm uppercase tracking-[0.15em] text-gray-400 hover:text-altora-gold transition-colors">Tecnología</a>
+            <a href="#portafolio" class="block text-sm uppercase tracking-[0.15em] text-gray-400 hover:text-altora-gold transition-colors">Portafolio</a>
+            <a href="#contacto" class="block text-sm uppercase tracking-[0.15em] font-bold text-altora-gold border border-altora-gold px-4 py-2 text-center hover:bg-altora-gold hover:text-black transition-all">COTIZACIÓN INSTANTÁNEA</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO SECTION (ESTRATEGIA DE VENTA RÁPIDA) -->
+        <section class="relative h-screen flex items-center justify-center text-center px-6 overflow-hidden">
+            <!-- Partículas doradas decorativas -->
+            <div class="hero-particles" aria-hidden="true"></div>
+            <div class="z-10 max-w-5xl animate-section" data-animate>
+                <p class="font-serif text-altora-gold tracking-[0.5em] mb-4 text-xs">PRÉCISION • EXCELLENCE • FIABILITÉ</p>
+                <h1 class="font-serif text-5xl md:text-8xl mb-8 leading-tight uppercase tracking-tighter">
+                    VIDRIOS <span class="text-white">IMPECABLES.</span><br>
+                    <span class="text-altora-gold">RIESGO CERO.</span>
+                </h1>
+                <p class="text-base md:text-xl text-gray-400 mb-12 max-w-3xl mx-auto font-light tracking-wide">
+                    Lavado de fachadas corporativas con drones de alta precisión. <br class="hidden md:block">
+                    Sin andamios, sin ruidos, resultados perfectos.
+                </p>
+                <a href="#contacto" class="cta-button inline-block px-12 py-5 bg-altora-gold text-black font-bold uppercase tracking-[0.2em] text-sm hover:scale-105 transition-transform shadow-[0_0_30px_rgba(212,175,55,0.4)]">
+                    COTIZAR MI EDIFICIO AHORA
+                </a>
+            </div>
+            <!-- Scroll indicator -->
+            <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce-slow">
+                <span class="text-altora-gold/40 text-2xl">▼</span>
+            </div>
+        </section>
+
+        <!-- ARGUMENTOS DE VENTA RELÁMPAGO -->
+        <section class="py-24 bg-[#050505] border-y border-white/5">
+            <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+                <div class="animate-section glass-card p-8 rounded-sm" data-animate>
+                    <div class="text-altora-gold text-3xl mb-4">⚡</div>
+                    <h3 class="font-serif text-altora-gold text-lg mb-2">EFICIENCIA</h3>
+                    <p class="text-sm text-gray-400">Lavamos su edificio en la mitad del tiempo que los métodos tradicionales.</p>
+                </div>
+                <div class="animate-section glass-card p-8 rounded-sm" data-animate>
+                    <div class="text-altora-gold text-3xl mb-4">🛡️</div>
+                    <h3 class="font-serif text-altora-gold text-lg mb-2">SEGURIDAD</h3>
+                    <p class="text-sm text-gray-400">100% libre de riesgos humanos. Operación certificada por Transport Canada.</p>
+                </div>
+                <div class="animate-section glass-card p-8 rounded-sm" data-animate>
+                    <div class="text-altora-gold text-3xl mb-4">🔇</div>
+                    <h3 class="font-serif text-altora-gold text-lg mb-2">DISCRECIÓN</h3>
+                    <p class="text-sm text-gray-400">Sin personal frente a sus ventanas. Privacidad total para sus clientes.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTORES ESPECÍFICOS -->
+        <section class="py-32">
+            <div class="container mx-auto px-6">
+                <h2 class="font-serif text-3xl md:text-5xl text-center mb-4 uppercase tracking-widest animate-section" data-animate>
+                    <span class="text-altora-gold">SOLUCIONES</span> POR SECTOR
+                </h2>
+                <p class="text-center text-gray-500 text-sm tracking-[0.3em] uppercase mb-20 animate-section" data-animate>Servicios especializados para cada industria</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+                    <!-- HOTELES -->
+                    <div class="glass-card p-12 border border-altora-gold/20 animate-section" data-animate>
+                        <span class="text-altora-gold text-2xl mb-4 block">▲</span>
+                        <h2 class="font-serif text-3xl mb-6 uppercase tracking-widest">HOTELES</h2>
+                        <p class="text-gray-400 mb-8 italic">"Mantenga sus 5 estrellas. Lavado silencioso que respeta la privacidad de sus huéspedes."</p>
+                        <a href="#contacto" class="text-xs uppercase tracking-widest font-bold text-altora-gold border-b border-altora-gold pb-2 hover:text-white hover:border-white transition-all">Agendar Lavado Discreto</a>
+                    </div>
+                    <!-- CORPORATIVOS -->
+                    <div class="glass-card p-12 border border-altora-gold/20 animate-section" data-animate>
+                        <span class="text-altora-gold text-2xl mb-4 block">▲</span>
+                        <h2 class="font-serif text-3xl mb-6 uppercase tracking-widest">CORPORATIVOS</h2>
+                        <p class="text-gray-400 mb-8 italic">"Reduzca costos de mantenimiento hoy. Tecnología UAV para fachadas de cristal complejas."</p>
+                        <a href="#contacto" class="text-xs uppercase tracking-widest font-bold text-altora-gold border-b border-altora-gold pb-2 hover:text-white hover:border-white transition-all">Solicitar Análisis de Costos</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TECNOLOGÍA UAV Y SEGURIDAD -->
+        <section id="tecnologia" class="py-32 bg-[#050505] border-y border-white/5 relative overflow-hidden">
+            <!-- Línea decorativa dorada -->
+            <div class="absolute top-0 left-1/2 w-px h-20 bg-gradient-to-b from-transparent to-altora-gold/30"></div>
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-20 animate-section" data-animate>
+                    <p class="text-altora-gold text-xs tracking-[0.5em] uppercase mb-4">Zona de Transparencia</p>
+                    <h2 class="font-serif text-3xl md:text-5xl uppercase tracking-widest mb-6">
+                        TECNOLOGÍA <span class="text-altora-gold">UAV</span> DE PRECISIÓN
+                    </h2>
+                    <p class="text-gray-500 text-sm max-w-2xl mx-auto">Nuestros drones de grado industrial combinan ingeniería aeroespacial con química avanzada para resultados que desafían la gravedad.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Tarjeta 1: Certificación -->
+                    <div class="glass-card p-10 border border-altora-gold/20 text-center animate-section group" data-animate>
+                        <span class="text-altora-gold text-3xl mb-6 block group-hover:scale-110 transition-transform">▲</span>
+                        <h3 class="font-serif text-altora-gold text-lg mb-4 tracking-widest">CERTIFICACIÓN TRANSPORT CANADA</h3>
+                        <p class="text-sm text-gray-400 leading-relaxed">Operación 100% legal y certificada. Cada misión cumple los estándares más exigentes de aviación civil canadiense. Pilotos licenciados y equipos inspeccionados.</p>
+                        <div class="mt-6 pt-6 border-t border-altora-gold/10">
+                            <span class="text-[10px] uppercase tracking-[0.3em] text-altora-gold/60 font-bold">▲ Operación Segura Certificada</span>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta 2: Químicos -->
+                    <div class="glass-card p-10 border border-altora-gold/20 text-center animate-section group" data-animate>
+                        <span class="text-altora-gold text-3xl mb-6 block group-hover:scale-110 transition-transform">▲</span>
+                        <h3 class="font-serif text-altora-gold text-lg mb-4 tracking-widest">QUÍMICOS BIO-AVANZADOS</h3>
+                        <p class="text-sm text-gray-400 leading-relaxed">Fórmulas ecológicas de alta eficacia diseñadas para cristal arquitectónico. Sin residuos tóxicos, sin daño a las juntas de sellado. Biodegradables al 100%.</p>
+                        <div class="mt-6 pt-6 border-t border-altora-gold/10">
+                            <span class="text-[10px] uppercase tracking-[0.3em] text-altora-gold/60 font-bold">▲ Químicos Bio-Avanzados</span>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta 3: Nitidez -->
+                    <div class="glass-card p-10 border border-altora-gold/20 text-center animate-section group" data-animate>
+                        <span class="text-altora-gold text-3xl mb-6 block group-hover:scale-110 transition-transform">▲</span>
+                        <h3 class="font-serif text-altora-gold text-lg mb-4 tracking-widest">NITIDEZ DIAMANTE</h3>
+                        <p class="text-sm text-gray-400 leading-relaxed">Resultados de limpieza de nivel industrial. Cada panel de vidrio queda con una transparencia cristalina que supera los estándares de la industria hotelera.</p>
+                        <div class="mt-6 pt-6 border-t border-altora-gold/10">
+                            <span class="text-[10px] uppercase tracking-[0.3em] text-altora-gold/60 font-bold">▲ Resultados de Nitidez Diamante</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CTA de sección -->
+                <div class="text-center mt-16 animate-section" data-animate>
+                    <a href="#contacto" class="inline-block px-10 py-4 border border-altora-gold text-altora-gold font-bold uppercase tracking-[0.2em] text-xs hover:bg-altora-gold hover:text-black transition-all">
+                        RESERVAR MI FECHA
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- PORTAFOLIO (GALERÍA ANTES/DESPUÉS) -->
+        <section id="portafolio" class="py-32">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-20 animate-section" data-animate>
+                    <p class="text-altora-gold text-xs tracking-[0.5em] uppercase mb-4">Nuestro Trabajo</p>
+                    <h2 class="font-serif text-3xl md:text-5xl uppercase tracking-widest mb-6">
+                        RESULTADOS QUE <span class="text-altora-gold">HABLAN</span>
+                    </h2>
+                    <p class="text-gray-500 text-sm max-w-2xl mx-auto">Cada proyecto es una transformación. Deslice para ver el poder de la tecnología UAV en acción.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Proyecto 1 -->
+                    <div class="glass-card border border-altora-gold/20 overflow-hidden animate-section group" data-animate>
+                        <div class="portfolio-slider relative aspect-[3/4] overflow-hidden">
+                            <img src="assets/images/portfolio_after_1.png" alt="Edificio corporativo después del lavado" class="absolute inset-0 w-full h-full object-cover" loading="lazy">
+                            <img src="assets/images/portfolio_before_1.png" alt="Edificio corporativo antes del lavado" class="portfolio-before absolute inset-0 w-full h-full object-cover" loading="lazy">
+                            <input type="range" min="0" max="100" value="50" class="portfolio-range absolute inset-0 w-full h-full cursor-ew-resize opacity-0 z-10" aria-label="Comparar antes y después">
+                            <div class="portfolio-divider absolute top-0 bottom-0 w-0.5 bg-altora-gold z-[5]" style="left: 50%">
+                                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-altora-gold flex items-center justify-center text-black font-bold text-xs">◀▶</div>
+                            </div>
+                            <div class="absolute top-3 left-3 bg-black/70 backdrop-blur-sm px-3 py-1 text-[10px] uppercase tracking-widest text-gray-400 z-[6]">Antes</div>
+                            <div class="absolute top-3 right-3 bg-altora-gold/90 backdrop-blur-sm px-3 py-1 text-[10px] uppercase tracking-widest text-black font-bold z-[6]">Después</div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-serif text-altora-gold text-sm tracking-widest mb-1">▲ TORRE CORPORATIVA</h3>
+                            <p class="text-[11px] text-gray-500">Montreal, QC — 22 pisos</p>
+                        </div>
+                    </div>
+
+                    <!-- Proyecto 2 -->
+                    <div class="glass-card border border-altora-gold/20 overflow-hidden animate-section group" data-animate>
+                        <div class="portfolio-slider relative aspect-[3/4] overflow-hidden">
+                            <img src="assets/images/portfolio_after_2.png" alt="Hotel de lujo después del lavado" class="absolute inset-0 w-full h-full object-cover" loading="lazy">
+                            <img src="assets/images/portfolio_before_2.png" alt="Hotel de lujo antes del lavado" class="portfolio-before absolute inset-0 w-full h-full object-cover" loading="lazy">
+                            <input type="range" min="0" max="100" value="50" class="portfolio-range absolute inset-0 w-full h-full cursor-ew-resize opacity-0 z-10" aria-label="Comparar antes y después">
+                            <div class="portfolio-divider absolute top-0 bottom-0 w-0.5 bg-altora-gold z-[5]" style="left: 50%">
+                                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-altora-gold flex items-center justify-center text-black font-bold text-xs">◀▶</div>
+                            </div>
+                            <div class="absolute top-3 left-3 bg-black/70 backdrop-blur-sm px-3 py-1 text-[10px] uppercase tracking-widest text-gray-400 z-[6]">Antes</div>
+                            <div class="absolute top-3 right-3 bg-altora-gold/90 backdrop-blur-sm px-3 py-1 text-[10px] uppercase tracking-widest text-black font-bold z-[6]">Después</div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-serif text-altora-gold text-sm tracking-widest mb-1">▲ HOTEL BOUTIQUE</h3>
+                            <p class="text-[11px] text-gray-500">Québec City, QC — 10 pisos</p>
+                        </div>
+                    </div>
+
+                    <!-- Proyecto 3 -->
+                    <div class="glass-card border border-altora-gold/20 overflow-hidden animate-section group" data-animate>
+                        <div class="portfolio-slider relative aspect-[3/4] overflow-hidden">
+                            <img src="assets/images/portfolio_after_3.png" alt="Torre de vidrio después del lavado" class="absolute inset-0 w-full h-full object-cover" loading="lazy">
+                            <img src="assets/images/portfolio_before_3.png" alt="Torre de vidrio antes del lavado" class="portfolio-before absolute inset-0 w-full h-full object-cover" loading="lazy">
+                            <input type="range" min="0" max="100" value="50" class="portfolio-range absolute inset-0 w-full h-full cursor-ew-resize opacity-0 z-10" aria-label="Comparar antes y después">
+                            <div class="portfolio-divider absolute top-0 bottom-0 w-0.5 bg-altora-gold z-[5]" style="left: 50%">
+                                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-altora-gold flex items-center justify-center text-black font-bold text-xs">◀▶</div>
+                            </div>
+                            <div class="absolute top-3 left-3 bg-black/70 backdrop-blur-sm px-3 py-1 text-[10px] uppercase tracking-widest text-gray-400 z-[6]">Antes</div>
+                            <div class="absolute top-3 right-3 bg-altora-gold/90 backdrop-blur-sm px-3 py-1 text-[10px] uppercase tracking-widest text-black font-bold z-[6]">Después</div>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-serif text-altora-gold text-sm tracking-widest mb-1">▲ SEDE FINANCIERA</h3>
+                            <p class="text-[11px] text-gray-500">Montreal, QC — 35 pisos</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MICRO-COPY DE CONFIANZA -->
+        <section class="py-20 border-t border-white/5 bg-[#050505]">
+            <div class="container mx-auto px-6 flex flex-wrap justify-center gap-12 text-[10px] uppercase tracking-[0.3em] font-bold text-gray-500">
+                <span class="flex items-center"><span class="text-altora-gold mr-2">▲</span> Operación Segura Certificada</span>
+                <span class="flex items-center"><span class="text-altora-gold mr-2">▲</span> Resultados de Nitidez Diamante</span>
+                <span class="flex items-center"><span class="text-altora-gold mr-2">▲</span> Químicos Bio-Avanzados</span>
+            </div>
+        </section>
+
+        <!-- FORMULARIO DE CONTACTO -->
+        <section id="contacto" class="py-32 relative overflow-hidden">
+            <!-- Línea decorativa dorada -->
+            <div class="absolute top-0 left-1/2 w-px h-20 bg-gradient-to-b from-transparent to-altora-gold/30"></div>
+            <div class="container mx-auto px-6 max-w-2xl">
+                <div class="text-center mb-16 animate-section" data-animate>
+                    <p class="text-altora-gold text-xs tracking-[0.5em] uppercase mb-4">Acción Directa</p>
+                    <h2 class="font-serif text-3xl md:text-5xl uppercase tracking-widest mb-6">
+                        COTIZAR MI <span class="text-altora-gold">EDIFICIO</span>
+                    </h2>
+                    <p class="text-gray-500 text-sm max-w-xl mx-auto">Respuesta garantizada en menos de 24 horas hábiles. Sin compromiso, sin presión.</p>
+                </div>
+
+                <form id="contact-form" class="glass-card p-10 md:p-14 border border-altora-gold/20 animate-section" data-animate>
+                    <div class="space-y-6">
+                        <!-- Nombre -->
+                        <div>
+                            <label for="form-name" class="block text-[10px] uppercase tracking-[0.3em] text-altora-gold/80 font-bold mb-3">▲ Nombre Completo</label>
+                            <input type="text" id="form-name" name="name" required placeholder="Ej: Jean-Pierre Tremblay" 
+                                class="w-full bg-black/50 border border-altora-gold/20 px-5 py-4 text-sm text-altora-cream placeholder-gray-600 focus:border-altora-gold focus:outline-none focus:shadow-[0_0_15px_rgba(212,175,55,0.15)] transition-all">
+                        </div>
+                        <!-- Email -->
+                        <div>
+                            <label for="form-email" class="block text-[10px] uppercase tracking-[0.3em] text-altora-gold/80 font-bold mb-3">▲ Correo Electrónico</label>
+                            <input type="email" id="form-email" name="email" required placeholder="Ej: info@empresa.ca"
+                                class="w-full bg-black/50 border border-altora-gold/20 px-5 py-4 text-sm text-altora-cream placeholder-gray-600 focus:border-altora-gold focus:outline-none focus:shadow-[0_0_15px_rgba(212,175,55,0.15)] transition-all">
+                        </div>
+                        <!-- Teléfono -->
+                        <div>
+                            <label for="form-phone" class="block text-[10px] uppercase tracking-[0.3em] text-altora-gold/80 font-bold mb-3">▲ Teléfono</label>
+                            <input type="tel" id="form-phone" name="phone" required placeholder="Ej: (514) 555-0123"
+                                class="w-full bg-black/50 border border-altora-gold/20 px-5 py-4 text-sm text-altora-cream placeholder-gray-600 focus:border-altora-gold focus:outline-none focus:shadow-[0_0_15px_rgba(212,175,55,0.15)] transition-all">
+                        </div>
+                    </div>
+
+                    <!-- Submit -->
+                    <button type="submit" id="form-submit" class="w-full mt-10 px-12 py-5 bg-altora-gold text-black font-bold uppercase tracking-[0.2em] text-sm hover:scale-[1.02] transition-all shadow-[0_0_30px_rgba(212,175,55,0.3)] hover:shadow-[0_0_50px_rgba(212,175,55,0.5)]">
+                        COTIZAR AHORA
+                    </button>
+
+                    <!-- Success Message (Hidden) -->
+                    <div id="form-success" class="hidden mt-6 text-center p-6 border border-altora-gold/30 bg-altora-gold/5">
+                        <span class="text-altora-gold text-2xl block mb-2">✓</span>
+                        <p class="text-altora-gold font-bold uppercase tracking-widest text-sm">Solicitud Enviada</p>
+                        <p class="text-gray-400 text-xs mt-2">Nuestro equipo se comunicará con usted en menos de 24 horas.</p>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-12 bg-black text-center border-t border-altora-gold/5">
+        <div class="mb-4">
+            <span class="font-serif text-altora-gold text-lg tracking-[0.3em]">ALTORA</span>
+        </div>
+        <p class="mb-2 text-[10px] text-gray-600 uppercase tracking-[0.2em]">© 2026 ALTORA AÉRO QUÉBEC</p>
+        <p class="text-[10px] text-gray-600 uppercase tracking-[0.2em]">Précision • Excellence • Fiabilité</p>
+    </footer>
+
+    <!-- EXIT INTENT POP-UP -->
+    <div id="exit-popup" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/80 backdrop-blur-sm">
+        <div class="glass-card border border-altora-gold/30 p-10 md:p-14 max-w-lg mx-4 text-center relative">
+            <button id="exit-popup-close" class="absolute top-4 right-4 text-gray-500 hover:text-altora-gold transition-colors text-xl" aria-label="Cerrar">✕</button>
+            <span class="text-altora-gold text-4xl block mb-4">▲</span>
+            <h3 class="font-serif text-2xl md:text-3xl uppercase tracking-widest mb-4">¿SE VA SIN COTIZAR?</h3>
+            <p class="text-gray-400 text-sm mb-8">Obtenga un análisis de costos gratuito para su edificio. Sin compromiso, sin presión.</p>
+            <a href="#contacto" id="exit-popup-cta" class="inline-block px-10 py-4 bg-altora-gold text-black font-bold uppercase tracking-[0.2em] text-xs hover:scale-105 transition-transform shadow-[0_0_30px_rgba(212,175,55,0.4)]">
+                COTIZACIÓN INSTANTÁNEA
+            </a>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

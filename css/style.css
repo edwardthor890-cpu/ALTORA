@@ -1,0 +1,303 @@
+/* ========================================
+   ALTORA - Estilo de Ingeniería Ultra-Lujo
+   Paleta: Negro Profundo, Oro Champagne, Crema
+   ======================================== */
+
+:root {
+    --gold: #D4AF37;
+    --gold-dark: #BF953F;
+    --gold-light: #E8D48B;
+    --black: #0A0A0A;
+    --cream: #F5F5DC;
+}
+
+/* --- BASE --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--black);
+    color: var(--cream);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* --- TIPOGRAFÍA --- */
+h1, h2, h3, .font-serif {
+    font-family: 'Cinzel', serif;
+    letter-spacing: 0.2em;
+}
+
+/* --- GLASSMORPHISM --- */
+.glass-card {
+    background: rgba(15, 15, 15, 0.7);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(212, 175, 55, 0.1);
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-card:hover {
+    box-shadow: 0 0 40px rgba(212, 175, 55, 0.12), 0 0 80px rgba(212, 175, 55, 0.05);
+    transform: translateY(-5px);
+    border-color: rgba(212, 175, 55, 0.25);
+}
+
+/* --- ANIMACIONES --- */
+@keyframes bounce-slow {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+.animate-bounce-slow {
+    animation: bounce-slow 4s ease-in-out infinite;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes shimmer {
+    0% { background-position: -200% center; }
+    100% { background-position: 200% center; }
+}
+
+@keyframes pulse-gold {
+    0%, 100% { box-shadow: 0 0 20px rgba(212, 175, 55, 0.3); }
+    50% { box-shadow: 0 0 40px rgba(212, 175, 55, 0.5); }
+}
+
+@keyframes float-particle {
+    0%, 100% { 
+        transform: translateY(0) translateX(0) scale(1); 
+        opacity: 0;
+    }
+    10% { opacity: 1; }
+    90% { opacity: 1; }
+    50% { 
+        transform: translateY(-100vh) translateX(50px) scale(0.5); 
+    }
+}
+
+/* Secciones animadas */
+.animate-section {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1), transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.animate-section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* --- CTA BUTTON --- */
+.cta-button {
+    position: relative;
+    overflow: hidden;
+}
+
+.cta-button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s;
+}
+
+.cta-button:hover::before {
+    left: 100%;
+}
+
+/* --- HERO PARTÍCULAS --- */
+.hero-particles {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.hero-particles::before,
+.hero-particles::after {
+    content: '';
+    position: absolute;
+    width: 3px;
+    height: 3px;
+    background: var(--gold);
+    border-radius: 50%;
+    animation: float-particle 8s ease-in-out infinite;
+}
+
+.hero-particles::before {
+    left: 20%;
+    bottom: 0;
+    animation-delay: 0s;
+}
+
+.hero-particles::after {
+    left: 70%;
+    bottom: 0;
+    animation-delay: 3s;
+}
+
+/* Partículas adicionales via box-shadow */
+.hero-particles {
+    box-shadow: 
+        inset 40vw 30vh 0 0 transparent,
+        inset 0 0 0 0 transparent;
+}
+
+/* --- GRADIENTES DORADOS --- */
+.text-gradient-gold {
+    background: linear-gradient(to right, var(--gold), #FFF, var(--gold-dark));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* --- PORTAFOLIO SLIDER --- */
+.portfolio-slider {
+    position: relative;
+    touch-action: none;
+}
+
+.portfolio-before {
+    clip-path: inset(0 0 0 50%);
+    transition: clip-path 0s;
+}
+
+.portfolio-range {
+    -webkit-appearance: none;
+    appearance: none;
+    background: transparent;
+    margin: 0;
+}
+
+.portfolio-range::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 1px;
+    height: 100%;
+    cursor: ew-resize;
+}
+
+.portfolio-range::-moz-range-thumb {
+    width: 1px;
+    height: 100%;
+    cursor: ew-resize;
+    border: none;
+    background: transparent;
+}
+
+.portfolio-divider {
+    pointer-events: none;
+    transition: left 0s;
+}
+
+/* --- FORMULARIO --- */
+input:focus {
+    border-color: var(--gold) !important;
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.15);
+}
+
+input::placeholder {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300;
+}
+
+/* --- EXIT POPUP --- */
+#exit-popup {
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+#exit-popup.show {
+    display: flex !important;
+    opacity: 1;
+}
+
+#exit-popup .glass-card {
+    transform: scale(0.9);
+    transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+#exit-popup.show .glass-card {
+    transform: scale(1);
+}
+
+/* --- MARCADORES DE LISTA --- */
+ul li::marker {
+    content: none;
+}
+
+/* --- HEADER TRANSITION --- */
+#main-header {
+    transition: all 0.3s ease;
+}
+
+#main-header.scrolled {
+    background: rgba(0, 0, 0, 0.95) !important;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom-color: rgba(212, 175, 55, 0.15);
+}
+
+#main-header.scrolled nav {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+    .glass-card:hover {
+        transform: none;
+    }
+    
+    h1 {
+        letter-spacing: 0.05em !important;
+    }
+
+    #contacto .glass-card {
+        padding: 2rem !important;
+    }
+}
+
+/* --- SCROLLBAR PERSONALIZADO --- */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--black);
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(212, 175, 55, 0.3);
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(212, 175, 55, 0.5);
+}
+
+/* --- SELECCIÓN DE TEXTO --- */
+::selection {
+    background: rgba(212, 175, 55, 0.3);
+    color: var(--cream);
+}
